@@ -1,5 +1,9 @@
 ## Migrating from PHP Typecho
 
+It shares the same database schema as the original PHP‑Typecho, so you can migrate your existing blog data directly.
+
+> Note: Regenerate passwords after migration.⚠️
+
 ```bash
 # Cloudflare (production)
 pnpm run db:migrate:cloudflare \
@@ -17,6 +21,13 @@ pnpm run db:migrate:dry-run \
   --uploads /path/to/usr/uploads
 ```
 
+⚠️ Password hashing is incompatible (PHP phpass → PBKDF2-SHA256), so reset passwords after migration:
+
+```bash
+pnpm run reset-password              # local
+pnpm run reset-password:cloudflare   # Cloudflare
+```
+
 | Option | Description | Default |
 |--------|-------------|---------|
 | `--source`, `-s` | Source SQLite database path | (required) |
@@ -27,9 +38,6 @@ pnpm run db:migrate:dry-run \
 | `--d1-name` | D1 database name | `typecho-cf-db` |
 | `--r2-bucket` | R2 bucket name | `typecho-cf-uploads` |
 
-Password hashing is incompatible (PHP phpass → PBKDF2-SHA256), so reset passwords after migration:
-
-```bash
-pnpm run reset-password              # local
-pnpm run reset-password:cloudflare   # Cloudflare
-```
+> **Q: Why is there an extra `typecho_contents_rendered` table in D1 after installation?**
+>
+> A: This project‑specific derived cache table stores pre‑rendered content. It does not alter native PHP‑Typecho tables.
