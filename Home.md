@@ -1,4 +1,4 @@
-# Welcome to the Cloudflare-Typecho wiki!
+Welcome to the Cloudflare-Typecho wiki!
 
 Cloudflare‑Typecho is a Typecho‑compatible blog system built on Astro + Cloudflare Workers + D1.
 Run your blog entirely on Cloudflare serverless, **no traditional server / PHP / MySQL required**.
