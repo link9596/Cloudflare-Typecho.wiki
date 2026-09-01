@@ -10,6 +10,7 @@
 ## 🛠️ Developer Docs
 - [[Plugin Development Guide]]
 - [[Theme Development Guide]]
+- [[Project File Index]]
 
 ## ❓ Help
 - [[Security & Test Rules]]
