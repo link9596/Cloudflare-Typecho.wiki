@@ -8,7 +8,7 @@
 
 
 ## 🛠️ Developer Docs
-- [[Plugin Development]]
+- [[Plugin Development Guide]]
 - [[Theme Development]]
 
 ## ❓ Help
