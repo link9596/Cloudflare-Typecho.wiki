@@ -46,13 +46,5 @@ Cloudflare‑Typecho (former Typecho‑CF) is a modern rewrite of traditional PH
 | Password hashing | ⚠️ Reset required after migration (different algorithm) |
 | PHP themes / plugins | ❌ Must be repackaged in the new format (TypeScript / npm) |
 
-## Pages Navigation
-- [Deployment‑Guide](Deployment‑Guide) — Deploy to Cloudflare
-- [Directory‑Structure](Directory‑Structure) — Repository structure
-- [Migrate‑From‑PHP‑Typecho](Migrate‑From‑PHP‑Typecho) — Migrate from PHP‑Typecho
-- [CLI‑Commands](CLI‑Commands) — CLI commands reference
-- [Theme‑Plugin‑Dev](Theme‑Plugin‑Dev) — Theme & plugin development
-- [Security‑Notes](Security‑Notes) — Security notes
-
 ## License
 MIT License
