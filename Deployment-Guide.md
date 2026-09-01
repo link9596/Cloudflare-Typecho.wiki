@@ -42,7 +42,7 @@ pnpm run dev
 
 `wrangler.toml` is gitignored — do not commit real `database_id` values or secrets.
 
-### CLI Deploy to Cloudflare via CLI (zero to production)
+### Deploy to Cloudflare via CLI (zero to production)
 
 **1. Log in to Cloudflare**
 
