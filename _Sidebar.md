@@ -1,0 +1,18 @@
+# Navigation
+
+[Home](Home)
+
+## 📖 User Docs
+- [[Deployment Guide]]
+
+## 🛠️ Developer Docs
+- [[Plugin Development]]
+- [[Theme Development]]
+
+## ❓ Help
+- [[Security Guidelines]]
+
+## External Links
+[GitHub Repository](https://github.com/link9596/Cloudflare‑Typecho)
+
+[Open Issues](https://github.com/link9596/Cloudflare‑Typecho/issues)
