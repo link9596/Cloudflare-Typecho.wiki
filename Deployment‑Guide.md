@@ -2,8 +2,18 @@
 
 ### Install via Cloudflare Dashboard
 
-1. Fork this repositories.
-2. Click the `Deploy to Cloudflare` button on the README page.
+- A Cloudflare account and a GitHub account are required.
+
+1. Click the `Deploy to Cloudflare` button on the README page.
+
+2. Follow the cloudflare deploy instrution:
+
+![deploy](https://r2-slow.lkin.cn/wiki%2FCloudflare-Typecho%2Fdeploy.jpg)
+
+Expand the `Advansed settings`, add variable name `INSTALL_TOKEN`, and a custom token.
+
+Finally click "deploy", wait for the deployment to complete, visit your domain name, and finish the initial setup following the installation wizard.
+
 ### Prerequisites
 
 - Node.js **22.12+**
