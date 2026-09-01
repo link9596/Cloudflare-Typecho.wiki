@@ -14,4 +14,4 @@
 
 ## ❓ Help
 - [[Security & Test Rules]]
-- [Open Issues](https://github.com/link9596/Cloudflare‑Typecho/issues)
+- [Open Issues](https://github.com/link9596/Cloudflare-Typecho/issues)
