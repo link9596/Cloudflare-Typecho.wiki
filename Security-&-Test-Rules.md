@@ -1,0 +1,4 @@
+- Admin APIs must use `requireAdminAction()` for authentication, authorization, and CSRF checks; admin redirects must be same-origin and limited to `/admin` paths.
+- Comment referer checks and post-comment redirects must trust sources by URL `origin`, not by string prefix or host-only comparison.
+- Frontend, admin, plugin route, and cache-hit responses are normalized by middleware with baseline security headers.
+- Every feature or bug fix needs matching regression coverage and must pass both `pnpm run test` and `pnpm run typecheck`.
