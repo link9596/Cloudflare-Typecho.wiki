@@ -4,7 +4,7 @@ Cloudflare‑Typecho is a Typecho‑compatible blog system built on Astro + Clou
 Run your blog entirely on Cloudflare serverless, **no traditional server / PHP / MySQL required**.
 
 ## Installation & Setup
-- [Deployment‑Guide](Deployment‑Guide) — Deploy to Cloudflare Workers
+- [Deployment‑Guide](Deployment‑Guide) — Deploy to Cloudflare
 
 ## Project Overview
 
@@ -45,7 +45,7 @@ Cloudflare‑Typecho (former Typecho‑CF) is a modern rewrite of traditional PH
 | PHP themes / plugins | ❌ Must be repackaged in the new format (TypeScript / npm) |
 
 ## Navigation
-- [Deployment‑Guide](Deployment‑Guide) — Deploy to Cloudflare Workers
+- [Deployment‑Guide](Deployment‑Guide) — Deploy to Cloudflare
 - [Directory‑Structure](Directory‑Structure) — Repository structure
 - [Migrate‑From‑PHP‑Typecho](Migrate‑From‑PHP‑Typecho) — Migrate from PHP‑Typecho
 - [CLI‑Commands](CLI‑Commands) — CLI commands reference
