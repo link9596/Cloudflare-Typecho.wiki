@@ -9,7 +9,7 @@
 
 ## 🛠️ Developer Docs
 - [[Plugin Development Guide]]
-- [[Theme Development]]
+- [[Theme Development Guide]]
 
 ## ❓ Help
 - [[Security Guidelines]]
