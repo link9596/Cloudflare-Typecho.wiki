@@ -20,7 +20,7 @@ Expand the `Advansed settings`, add variable name `INSTALL_TOKEN`, and a custom 
 
 Finally click "deploy", wait for the deployment to complete, visit your domain name, and finish the initial setup following the installation wizard.
 
-### Local development (zero to running)
+### CLI Local development (zero to running)
 
 ```bash
 git clone https://github.com/eslizn/typecho-cf.git
@@ -42,7 +42,7 @@ pnpm run dev
 
 `wrangler.toml` is gitignored — do not commit real `database_id` values or secrets.
 
-### Deploy to Cloudflare (zero to production)
+### CLI Deploy to Cloudflare (zero to production)
 
 **1. Log in to Cloudflare**
 
