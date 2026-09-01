@@ -1,5 +1,11 @@
 ## Installation & Deployment
 
+### Prerequisites
+
+- Node.js **22.12+**
+- [pnpm](https://pnpm.io) (`npm install -g pnpm`)
+- A Cloudflare account (only required for Cloudflare deployment)
+
 ### Install via Cloudflare Dashboard
 
 - A Cloudflare account and a GitHub account are required.
@@ -13,12 +19,6 @@
 Expand the `Advansed settings`, add variable name `INSTALL_TOKEN`, and a custom token.
 
 Finally click "deploy", wait for the deployment to complete, visit your domain name, and finish the initial setup following the installation wizard.
-
-### Prerequisites
-
-- Node.js **22.12+**
-- [pnpm](https://pnpm.io) (`npm install -g pnpm`)
-- A Cloudflare account (only required for Cloudflare deployment)
 
 ### Local development (zero to running)
 
