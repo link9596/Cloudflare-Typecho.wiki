@@ -3,7 +3,7 @@
 [Home](Home)
 
 ## 📖 User Docs
-- [[Deployment Guide]]
+- [[Deployment-Guide]]
 
 ## 🛠️ Developer Docs
 - [[Plugin Development]]
