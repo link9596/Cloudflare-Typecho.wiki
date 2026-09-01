@@ -10,9 +10,11 @@ Run your blog entirely on Cloudflare serverless, **no traditional server / PHP /
 
 Cloudflare‑Typecho (former Typecho‑CF) is a modern rewrite of traditional PHP‑based Typecho, running on Cloudflare serverless stack.
 
-- Keep original Typecho core database schema, support migrate articles, categories, tags, comments, attachments from PHP‑Typecho.
-- Powered by Cloudflare Workers, D1(SQLite), R2 Object Storage. Personal usage within free tier is available.
-- Written in TypeScript + Astro. **PHP‑original themes/plugins are NOT compatible, need re‑development**.
+- 🚀 **Astro SSR + Cloudflare Workers** edge runtime
+- 🗄️ **D1 (SQLite)** relational database for blog content
+- 📦 **R2 Object Storage** for images and attachments
+- 🔄 Full compatibility with original PHP‑Typecho table schema, migrate old blog data
+- ✨ Pre‑rendered Markdown cache to reduce Worker CPU usage and cold‑start failures
 
 ## Features
 
