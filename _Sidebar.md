@@ -4,7 +4,7 @@
 
 ## 📖 User Docs
 - [[Deployment-Guide]]
-- [[Databast & migration]]
+- [[Database & migration]]
 
 
 ## 🛠️ Developer Docs
