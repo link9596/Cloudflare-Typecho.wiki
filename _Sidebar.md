@@ -12,5 +12,5 @@
 - [[Theme Development Guide]]
 
 ## ❓ Help
-- [[Security Guidelines]]
+- [[Security & Test Rules]]
 - [Open Issues](https://github.com/link9596/Cloudflare‑Typecho/issues)
