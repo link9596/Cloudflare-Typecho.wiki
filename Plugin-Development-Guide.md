@@ -2,8 +2,6 @@
 
 > This document is the complete reference for Typecho-CF plugin development. `typecho-plugin-antispam/` serves as the working example.
 
-[中文](README.md)
-
 ---
 
 ## Directory Structure
